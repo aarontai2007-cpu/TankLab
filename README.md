@@ -6,7 +6,7 @@ An interactive Streamlit app that simulates a rigid gas tank being **filled** fr
 high-pressure supply line or **emptied** (blown down) to the atmosphere through a valve.
 It is a Category 5 project: a transient thermodynamic system.
 
-**Live app:** [(https://tanklab-qkdrzs7hytb7ewsy3r5hzj.streamlit.app/)]
+**Live app:** https://tanklab-qkdrzs7hytb7ewsy3r5hzj.streamlit.app/
 
 ## What it does
 - Solves the transient mass and energy balances for the tank:
